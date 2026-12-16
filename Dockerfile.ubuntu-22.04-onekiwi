@@ -86,7 +86,14 @@ RUN \
 		openssh-server \
 		openssh-client \
 		file \
-		rsync
+		rsync \
+		clang \
+		gettext \
+		swig \
+		zlib1g-dev \
+		python3-setuptools \
+		python3-distutils \
+		u-boot-tools
 
 # Setup locales
 RUN \

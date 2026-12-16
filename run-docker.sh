@@ -15,6 +15,7 @@ Example :
   $ $0 rzv2h-v6.0
   $ $0 som_v2h-v6.0
   $ $0 luckfox-pico
+  $ $0 nxp-ls1012a-openwrt
 EOF
 }
 
@@ -36,6 +37,9 @@ case "$1" in
     som_v2h-v6.0)
         YOCTO_NAME="yocto-$1"
  	;;	
+    nxp-ls1012a-openwrt)
+        YOCTO_NAME=$1
+        ;;
     luckfox-pico)
         YOCTO_NAME=$1
         ;;

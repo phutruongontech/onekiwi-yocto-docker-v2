@@ -24,3 +24,8 @@
 - **$** `./run-docker.sh stm32mp13`
 - **onekiwi@(docker)$** `./get-source.sh`
 - **onekiwi@(docker)$** `./run.sh`
+
+## nxp-ls1012a-openwrt
+- **$** `./run-docker.sh nxp-ls1012a-openwrt`
+- **onekiwi@(docker)$** `./get-source.sh`
+- **onekiwi@(docker)$** `./run.sh`
