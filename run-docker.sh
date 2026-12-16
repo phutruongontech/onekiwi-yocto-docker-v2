@@ -1,6 +1,6 @@
 #!/bin/bash
 
-DOCKER_IMAGE_TAG="ubuntu-22.04-onekiwi"
+DOCKER_IMAGE_TAG="nxp-yocto"
 DOCKER_USER="onekiwi"
 DOCKER_WORKDIR="/home/${DOCKER_USER}/yocto"
 YOCTO_NAME=""
@@ -49,7 +49,16 @@ case "$1" in
         ;;
 esac
 
-docker run -it --rm \
-    --name=onekiwi-yocto \
+# NXP branch: dedicated image + persistent container (no --rm)
+DOCKER_CONTAINER="nxp-yocto"
+
+if [ -n "$(docker ps -aq -f name=^${DOCKER_CONTAINER}$)" ]; then
+    echo "container ${DOCKER_CONTAINER} already exists, attaching"
+    docker start -ai ${DOCKER_CONTAINER}
+    exit 0
+fi
+
+docker run -it \
+    --name=${DOCKER_CONTAINER} \
     --volume $(pwd)/${YOCTO_NAME}:${DOCKER_WORKDIR} \
     "${DOCKER_IMAGE_TAG}"

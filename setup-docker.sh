@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 DOCKER_FILE="Dockerfile.ubuntu-22.04-onekiwi"
-DOCKER_IMAGE_TAG="ubuntu-22.04-onekiwi"
+DOCKER_IMAGE_TAG="nxp-yocto"
 DOCKER_USER="onekiwi"
 DOCKER_GIT_USER="OneKiwi"
 DOCKER_GIT_EMAIL="productdev@ontech.com.vn"
